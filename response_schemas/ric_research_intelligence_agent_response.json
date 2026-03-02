@@ -1,0 +1,34 @@
+{
+  "agent_name": "RIC Research Intelligence Agent",
+  "agent_id": "69a536f5d59147c2c2e3d0e3",
+  "description": "Comprehensive AI agent that supports end-to-end research study operations across the 13-stage research pipeline \u2014 from survey goal framing through insight activation and reuse.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pipeline_stage": "string",
+    "stage_name": "string",
+    "analysis": "string",
+    "recommendations": "string",
+    "deliverables": "string",
+    "next_steps": "string",
+    "quality_checks": "string"
+  },
+  "example_response": {
+    "pipeline_stage": "The research pipeline stage being addressed (1-13)",
+    "stage_name": "Name of the pipeline stage",
+    "analysis": "Main analysis and guidance content",
+    "recommendations": "Specific actionable recommendations",
+    "deliverables": "Key deliverables or outputs from this stage",
+    "next_steps": "Suggested next steps in the pipeline",
+    "quality_checks": "Quality validation points and checks"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Research Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "ric_agent",
+        "type": "Agent",
+        "label": "RIC Research Intelligence Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a536f5d59147c2c2e3d0e3"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Research Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "ric_agent"
+      },
+      {
+        "source": "ric_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "69a536f5d59147c2c2e3d0e3",
+      "name": "RIC Research Intelligence Agent",
+      "description": "Comprehensive AI agent that supports end-to-end research study operations across the 13-stage research pipeline — from survey goal framing through insight activation and reuse.",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "agent_type": "json",
+      "file_output": false,
+      "voice_config": null,
+      "image_output_config": null
+    }
+  ]
+}
